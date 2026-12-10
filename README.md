@@ -1,4 +1,6 @@
-# Recipe Scraping & Ingredient NER Pipeline
+# PantryParser
+
+### Recipe Scraping & Ingredient NER Pipeline
 
 End-to-end pipeline that **scrapes 10,000 recipes from food.com**, trains a custom **spaCy Named-Entity-Recognition model** to pull clean ingredient names out of messy ingredient phrases, and analyses the resulting cuisine (ingredient frequencies, recipe-size distribution and the Zipf-like frequency–rank law).
 
