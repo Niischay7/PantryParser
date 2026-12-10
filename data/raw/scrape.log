@@ -1,0 +1,45 @@
+[11:54:15] Fetching sitemap URL list...
+[11:54:17] Sitemap has 14000 URLs; 0 already scraped; 14000 remaining to try.
+[11:54:58] Fetching sitemap URL list...
+[11:55:00] Sitemap has 14000 URLs; 107 already scraped; 13893 remaining to try.
+[11:55:11] progress: 250 scraped / 0 failed / target 10000
+[11:55:29] progress: 500 scraped / 0 failed / target 10000
+[11:55:43] progress: 750 scraped / 0 failed / target 10000
+[11:55:58] progress: 1000 scraped / 0 failed / target 10000
+[11:56:15] progress: 1250 scraped / 0 failed / target 10000
+[11:56:31] progress: 1500 scraped / 0 failed / target 10000
+[11:56:46] progress: 1750 scraped / 0 failed / target 10000
+[11:57:01] progress: 2000 scraped / 0 failed / target 10000
+[11:57:14] progress: 2250 scraped / 0 failed / target 10000
+[11:57:26] progress: 2500 scraped / 0 failed / target 10000
+[11:57:39] progress: 2750 scraped / 0 failed / target 10000
+[11:57:51] progress: 3000 scraped / 0 failed / target 10000
+[11:58:04] progress: 3250 scraped / 0 failed / target 10000
+[11:58:16] progress: 3500 scraped / 0 failed / target 10000
+[11:58:29] progress: 3750 scraped / 0 failed / target 10000
+[11:58:47] progress: 4000 scraped / 0 failed / target 10000
+[11:59:03] progress: 4250 scraped / 0 failed / target 10000
+[11:59:19] progress: 4500 scraped / 0 failed / target 10000
+[11:59:35] progress: 4750 scraped / 0 failed / target 10000
+[11:59:51] progress: 5000 scraped / 0 failed / target 10000
+[12:00:08] progress: 5250 scraped / 0 failed / target 10000
+[12:00:26] progress: 5500 scraped / 0 failed / target 10000
+[12:00:41] progress: 5750 scraped / 0 failed / target 10000
+[12:00:58] progress: 6000 scraped / 0 failed / target 10000
+[12:01:14] progress: 6250 scraped / 0 failed / target 10000
+[12:01:29] progress: 6500 scraped / 0 failed / target 10000
+[12:01:45] progress: 6750 scraped / 0 failed / target 10000
+[12:02:01] progress: 7000 scraped / 0 failed / target 10000
+[12:02:17] progress: 7250 scraped / 0 failed / target 10000
+[12:02:32] progress: 7500 scraped / 0 failed / target 10000
+[12:02:48] progress: 7750 scraped / 0 failed / target 10000
+[12:03:04] progress: 8000 scraped / 0 failed / target 10000
+[12:03:20] progress: 8250 scraped / 0 failed / target 10000
+[12:03:38] progress: 8500 scraped / 0 failed / target 10000
+[12:03:58] progress: 8750 scraped / 0 failed / target 10000
+[12:04:11] progress: 9000 scraped / 0 failed / target 10000
+[12:04:22] progress: 9250 scraped / 0 failed / target 10000
+[12:04:33] progress: 9500 scraped / 0 failed / target 10000
+[12:04:44] progress: 9750 scraped / 0 failed / target 10000
+[12:04:56] progress: 10000 scraped / 0 failed / target 10000
+[12:05:02] DONE. success=10000 fail=0
